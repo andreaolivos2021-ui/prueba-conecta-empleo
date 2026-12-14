@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Pantalla 1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="marca">Conecta Empleo</div>
+    <nav aria-label="Navegación entre pantallas">
+      <a href="index.html" class="activo">1. Estudiantes / Egresados</a>
+      <a href="pantalla2.html">2. Crecimiento y Cambio</a>
+      <a href="pantalla3.html">3. Acceso Simple y Móvil</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="encabezado-seccion">
+      <span class="etiqueta">Segmento 1: Estudiantes universitarios y recién egresados</span>
+      <h1>Prácticas, primer empleo y ruta de habilidades</h1>
+      <p>Filtra vacantes según tu nivel, revisa requisitos obligatorios y guarda fechas límite.</p>
+    </section>
+
+    <section class="grid-tarjetas">
+      <article class="tarjeta">
+        <h2>Buscador con requisitos claros</h2>
+        <p>Nivel: Prácticas / Junior. Requisito obligatorio: inglés básico o intermedio. Cierra en 5 días.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>Ruta de habilidades</h2>
+        <p>Te faltan 2 habilidades clave para el rol. Revisa cursos cortos y mentorías sugeridas.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>Recordatorios y estado</h2>
+        <p>Convocatoria guardada: Analista Junior. Estado actual: Revisión de postulación.</p>
+      </article>
+    </section>
+
+    <section class="bloque-ia">
+      <h2>Asistente de ruta de habilidades (IA)</h2>
+      <p>Sugiere habilidades y cursos según tu meta profesional. Tú decides qué meta elegir o qué sugerencias aceptar.</p>
+      <div class="acciones">
+        <button type="button" class="btn-primario" onclick="document.getElementById('estado1').textContent = 'Ruta actualizada con tu meta seleccionada. Puedes editarla cuando quieras.'">
+          Aplicar sugerencia de ruta
+        </button>
+        <a href="pantalla2.html" class="btn-secundario">Ir a Pantalla 2</a>
+      </div>
+      <p id="estado1" class="mensaje-estado">Estado: Meta activa lista para revisar.</p>
+    </section>
+  </main>
+</body>
+</html>

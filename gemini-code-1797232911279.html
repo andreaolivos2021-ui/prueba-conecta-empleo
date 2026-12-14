@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Pantalla 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="marca">Conecta Empleo</div>
+    <nav aria-label="Navegación entre pantallas">
+      <a href="index.html">1. Estudiantes / Egresados</a>
+      <a href="pantalla2.html" class="activo">2. Crecimiento y Cambio</a>
+      <a href="pantalla3.html">3. Acceso Simple y Móvil</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="encabezado-seccion">
+      <span class="etiqueta">Segmento 2: Profesionales que buscan crecer o cambiar de sector</span>
+      <h1>Comparación de ofertas, compatibilidad y control de datos</h1>
+      <p>Compara condiciones laborales lado a lado y revisa con transparencia cómo encaja tu perfil.</p>
+    </section>
+
+    <section class="grid-tarjetas">
+      <article class="tarjeta">
+        <h2>Comparador de ofertas</h2>
+        <p>Oferta A: Híbrido, rango claro, crecimiento medio. Oferta B: Remoto, beneficios y capacitación.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>Compatibilidad por sector</h2>
+        <p>78% de afinidad con tu experiencia actual. Brecha principal: gestión de proyectos en el nuevo rubro.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>Privacidad y postulaciones</h2>
+        <p>Controla qué información compartes y consulta el avance real de cada proceso activo.</p>
+      </article>
+    </section>
+
+    <section class="bloque-ia">
+      <h2>Recomendador explicable de roles (IA)</h2>
+      <p>Explica por qué se recomienda un puesto según tus habilidades y te permite ajustar o desactivar criterios.</p>
+      <div class="acciones">
+        <button type="button" class="btn-primario" onclick="document.getElementById('estado2').textContent = 'Criterios ajustados: priorizando modalidad flexible y transparencia salarial.'">
+          Ajustar criterios de afinidad
+        </button>
+        <a href="pantalla3.html" class="btn-secundario">Ir a Pantalla 3</a>
+      </div>
+      <p id="estado2" class="mensaje-estado">Estado: Explicación visible para cada oferta sugerida.</p>
+    </section>
+  </main>
+</body>
+</html>
